@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AM or PM Checker</title>
+</head>
+<body>
+  <button onclick="checkTime()">Check Time</button>
+
+  <script>
+    function checkTime() {
+      let now = new Date();       // Get current date and time
+      let hours = now.getHours(); // Extract the hour (0–23)
+
+      if (hours < 12) {
+        alert("Its AM");
+      } else {
+        alert("Its PM");
+      }
+    }
+  </script>
+</body>  
+</html>

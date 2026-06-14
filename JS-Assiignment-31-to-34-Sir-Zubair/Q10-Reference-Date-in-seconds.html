@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elapsed Seconds Example</title>
+</head>
+<body>
+  <script>
+    // Reference date: Sat Dec 05 2015 22:50:16 GMT+0500 (PKT)
+    let referenceDate = new Date("Dec 05, 2015 22:50:16");
+
+    // Beginning of 2015
+    let startOf2015 = new Date("Jan 01, 2015 00:00:00");
+
+    // Difference in milliseconds
+    let diffInMs = referenceDate - startOf2015;
+
+    // Convert to seconds
+    let diffInSeconds = Math.floor(diffInMs / 1000);
+
+    // Display result in browser
+    document.write(
+      "On reference date " + referenceDate +
+      ", " + diffInSeconds +
+      " seconds had passed since beginning of 2015"
+    );
+  </script>
+</body>
+</html>

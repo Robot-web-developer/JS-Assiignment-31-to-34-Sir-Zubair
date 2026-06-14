@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Current Month Alert</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: #222;
+      color: #fff;
+      padding: 20px 40px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Click the button to see the current month</h2>
+    <button onclick="showMonth()">Show Month</button>
+  </div>
+
+  <script>
+    function showMonth() {
+     
+      const months = [
+        "January", "February", "March", "April", "May", "June",
+        "July", "August", "September", "October", "November", "December"
+      ];
+
+      // Get current month index (0 = January, 11 = December)
+      const now = new Date();
+      const currentMonth = months[now.getMonth()];
+
+      // Alert the month
+      alert("Current month: " + currentMonth);
+    }
+  </script>
+</body>
+</html>

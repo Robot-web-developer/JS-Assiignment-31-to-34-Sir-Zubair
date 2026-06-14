@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun Day Checker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: #222;
+      color: #fff;
+      padding: 20px 40px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Check if today is Fun day!</h2>
+    <button onclick="checkDay()">Check Day</button>
+  </div>
+
+  <script>
+    function checkDay() {
+      const now = new Date();
+      const day = now.getDay(); // 0 = Sunday, 6 = Saturday
+
+      if (day === 0 || day === 6) {
+        alert("It's Fun day");
+      } else {
+        alert("It's a weekday");
+      }
+    }
+  </script>
+</body>
+</html>

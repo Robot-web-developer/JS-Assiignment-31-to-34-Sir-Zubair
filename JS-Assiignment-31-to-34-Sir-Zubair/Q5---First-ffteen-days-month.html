@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day Checker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      background: #222;
+      color: #fff;
+      padding: 20px 40px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Check the part of the month</h2>
+    <button onclick="checkDate()">Check Date</button>
+  </div>
+
+  <script>
+    function checkDate() {
+      const now = new Date();
+      const dayOfMonth = now.getDate(); // 1–31
+
+      if (dayOfMonth < 16) {
+        alert("First fifteen days of the month");
+      } else {
+        alert("Last days of the month");
+      }
+    }
+  </script>
+</body>
+</html>

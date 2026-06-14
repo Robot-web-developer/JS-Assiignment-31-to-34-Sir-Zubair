@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramadan Days Passed</title>
+</head>
+<body>
+  <script>
+    // Create a Date object for 1st Ramadan, 2015
+    let ramadanStart = new Date(2015, 5, 18); 
+    // Month is zero-based: 5 = June
+
+    // Get today's date
+    let today = new Date();
+
+    // Calculate difference in milliseconds
+    let diffInMs = today - ramadanStart;
+
+    // Convert milliseconds to days
+    let diffInDays = Math.floor(diffInMs / (1000 * 60 * 60 * 24));
+
+    // Show result
+    alert(diffInDays + " days have passed since 1st Ramadan, 2015");
+  </script>
+</body>
+</html>
